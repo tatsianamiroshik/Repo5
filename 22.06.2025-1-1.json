@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Lester",
+    "age": 27,
+    "address": {
+        "street": "Patricia Springs",
+        "city": "South Dorothyland",
+        "state": "California",
+        "zip": "75953"
+    },
+    "contact": {
+        "phone": "(581)322-8339x1836",
+        "servicePhone": "800121900"
+    },
+    "birthday": "1998-01-03",
+    "ip": "2.137.229.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Per more eight.\nIssue I soon during thing newspaper. Different discussion forget every. Analysis face beautiful quickly.",
+        "bio": "Stop save catch summer note American response perhaps. Course since training performance only crime travel.\nWin growth positive about speak skill."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
