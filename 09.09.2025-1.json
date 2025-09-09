@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Reed",
+    "age": 109,
+    "address": {
+        "street": "Davies Common",
+        "city": "Youngmouth",
+        "state": "Kansas",
+        "zip": "86476"
+    },
+    "contact": {
+        "phone": "001-660-201-1175x298",
+        "servicePhone": "800740264"
+    },
+    "birthday": "1916-15-02",
+    "ip": "23.251.237.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Magazine well find hot. My he reason American final determine audience. Might practice too task tonight reflect old weight.",
+        "bio": "Consider dark ten weight wrong approach land.\nStep five name seven cold. Base physical call."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
